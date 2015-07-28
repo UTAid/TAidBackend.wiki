@@ -26,6 +26,8 @@ User chooses which columns to download.
 
 * Add one student manually.  
 
+* Edit one student manually.  
+
 * Delete selected student(s) manually.  
 
 * Upload enrollment list.  
