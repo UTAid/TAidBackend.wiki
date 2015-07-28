@@ -1,1 +1,1 @@
-Welcome to the TAid wiki!
+Let's have a cool Home Wiki page. When we have time... ;)
