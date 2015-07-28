@@ -18,14 +18,36 @@ A course instance includes the session (e.g., CSCA08 Fall 2015). It is up to the
 The format of the student list is  
 `student_id,last_name,first_names,student_number,email,id1,id2,id3`
 
+* View student list.  
+User chooses which columns to view.
+
+* Download student list.  
+User chooses which columns to download.
+
+* Add one student manually.  
+
+* Delete selected student(s) manually.  
+
 * Upload enrollment list.  
 The format of the enrollment list is:
 `student_id,lecture_section,tutorial_section,practical_section`
+
+* View enrollment list.  
+User chooses which columns to view.
+
+* Download enrollment list.  
+User chooses which columns to download.
+
+* Update enrollment info for selected student(s) manually.  
 
 * Upload TA list.  
 The format of the TA list is:  
 `utorid,last_name,first_names,email`  
 We are not, at this point, interested in access rights (e.g., TA1 only sees A2).
+
+* View TA list.
+
+* Delete selected TA(s).
 
 * Upload a grades file in MarkUs format, for an assignment that is created through the web form (form needs assignment name only).  
 The MarkUs format is  
