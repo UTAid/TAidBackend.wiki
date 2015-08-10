@@ -8,11 +8,11 @@
 * Create a course instance.  
 A course instance includes the session (e.g., CSCA08 Fall 2015). It is up to the user whether she wants to create a single instance for several lecture sections, or an instance per section (e.g., CSCA08 Fall 2015 LEC01).
 
-* Integrate the calendar with the course set-up ("events"). This includes:
-  * lectures (repeated)
-  * tutorials (repeated)
-  * practicals (repeated)
-  * one-time events: office hours, review sessions, etc. -- the nature of event should be specified by the user.
+* Integrate the calendar with the course set-up ("events"). This includes: - wip (by edouard)
+  * lectures (repeated) - wip (in branch django-schedular)
+  * tutorials (repeated) - wip (in branch django-schedular)
+  * practicals (repeated) - wip (in branch django-schedular)
+  * one-time events: office hours, review sessions, etc. -- the nature of event should be specified by the user. - wip (in branch django-schedular)
 
 * Upload student list.  
 The format of the student list is  
